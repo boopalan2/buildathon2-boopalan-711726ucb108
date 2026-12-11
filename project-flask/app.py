@@ -13,7 +13,7 @@ Folders:
     templates/   your HTML pages (base.html = the shared layout)
     static/      your CSS (and images)
 """
-from flask import Flask, redirect, render_template, request, url_for
+from flask import Flask, redirect, render_template, request, url_for # type: ignore
 
 app = Flask(__name__)
 
